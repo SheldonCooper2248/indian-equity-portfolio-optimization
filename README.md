@@ -84,7 +84,7 @@ The visualizations help identify:
 
 The scatter plot illustrates the risk-return tradeoff across 5,000 randomly generated portfolios. Each point represents a different portfolio allocation.
 
-![Efficient Frontier](results/efficient_frontier.png)
+![Efficient Frontier](efficient_frontier.png)
 
 ## 9. Author
 
